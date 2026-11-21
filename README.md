@@ -1,7 +1,7 @@
 # Hello! 👋
 I'm a 14 year old developer from Colombia who makes game mods (mainly Geometry Dash), tools, and other fun projects :)
 
-I mainly work on making mods for [Geode SDK](https://geode-sdk.org) but every once in a while I'll work on some other stuff
+I am a mod developer for [Geode SDK](https://geode-sdk.org), but every once in a while I'll try something new
 
 My main programming languages are Python, C++ and Rust, and I also know a little bit of Reverse Engineering
 
