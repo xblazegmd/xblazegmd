@@ -1,5 +1,5 @@
 # Hello! 👋
-I'm a 14 year old developer from Colombia who makes game mods (mainly Geometry Dash), tools, and other fun projects :)
+I'm a 15 year old developer from Colombia who makes game mods (mainly Geometry Dash), tools, and other fun projects :)
 
 I am a mod developer for [Geode SDK](https://geode-sdk.org), but every once in a while I'll try something new
 
